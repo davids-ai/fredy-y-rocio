@@ -750,7 +750,10 @@ body.is-open .sound-btn {
 @media (max-width: 899px) {
   .gate { padding: 8vh 18px 10vh; }
   .gate-flowers { height: 122%; top: -11%; }
-  .rose-float { display: none; }
+  .card { padding-left: 62px; padding-right: 62px; }
+  .rose-float-left, .rose-float-right { width: 108px; }
+  .rose-float-left { left: -60px; top: 28px; }
+  .rose-float-right { right: -56px; bottom: 8px; }
 }
 
 @media (min-width: 900px) {
