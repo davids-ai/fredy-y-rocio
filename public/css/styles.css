@@ -124,7 +124,7 @@ body.is-open .gate {
 }
 .gate-baptism {
   margin: 16px auto 0;
-  max-width: 280px;
+  max-width: 16em;
   font-family: var(--serif);
   font-size: 1.05rem;
   line-height: 1.35;
@@ -432,7 +432,7 @@ main { outline: none; }
 }
 .date-line {
   margin: 14px auto 0;
-  max-width: 12em;
+  max-width: 16em;
   font-family: var(--serif);
   font-size: 1.7rem;
   line-height: 1.15;
@@ -747,10 +747,10 @@ body.is-open .sound-btn {
   100% { opacity: 0; transform: translate(calc(-50% + var(--x)), calc(-50% + var(--y))) scale(1) rotate(var(--r)); }
 }
 
-@media (max-width: 720px) {
-  .rose-float-left, .rose-float-right { width: 112px; }
-  .rose-float-left { left: -40px; top: 64px; }
-  .rose-float-right { right: -36px; }
+@media (max-width: 899px) {
+  .gate { padding: 8vh 18px 10vh; }
+  .gate-flowers { height: 122%; top: -11%; }
+  .rose-float { display: none; }
 }
 
 @media (min-width: 900px) {

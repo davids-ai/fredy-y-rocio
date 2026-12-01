@@ -2,26 +2,26 @@
  * Datos de la invitación.
  * Cuando tengan fecha, lugar y WhatsApp, completa solo este objeto.
  *
- * fechaISO: "2027-01-09T00:00:00-05:00"
- * fechaTexto: "Sábado 9 de enero de 2027"
+ * fechaISO: "2027-01-09T15:30:00-05:00"
+ * fechaTexto: "Sábado 9 de enero de 2027, 3:30 p. m."
  * whatsapp: "573001112233"  (indicativo + número, sin + ni espacios)
  * maps: enlace de Google Maps, o deja vacío y usa direccion
  */
 const EVENTO = {
   novio: "Fredy",
   novia: "Rocío",
-  fechaISO: "2027-01-09T00:00:00-05:00",
-  fechaTexto: "Sábado 9 de enero de 2027",
+  fechaISO: "2027-01-09T15:30:00-05:00",
+  fechaTexto: "Sábado 9 de enero de 2027, 3:30 p. m.",
   ceremonia: {
     lugar: "Hacienda Biafra",
     direccion: "",
-    hora: "",
+    hora: "3:30 p. m.",
     maps: "https://www.google.com/maps/place/Hacienda+Biafra/@5.7292483,-72.9611851,1328m/data=!3m2!1e3!4b1!4m6!3m5!1s0x8e6a469ba6786c9b:0x6f23c311f522c9e5!8m2!3d5.7292483!4d-72.9611851!16s%2Fg%2F11bz07cd9j",
   },
   recepcion: {
     lugar: "Hacienda Biafra",
     direccion: "",
-    hora: "",
+    hora: "3:30 p. m.",
     maps: "https://www.google.com/maps/place/Hacienda+Biafra/@5.7292483,-72.9611851,1328m/data=!3m2!1e3!4b1!4m6!3m5!1s0x8e6a469ba6786c9b:0x6f23c311f522c9e5!8m2!3d5.7292483!4d-72.9611851!16s%2Fg%2F11bz07cd9j",
   },
   whatsapp: "573102307772",
